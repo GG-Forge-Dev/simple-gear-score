@@ -1,0 +1,24 @@
+## Interface: 16001
+## Title: SimpleGearScore
+## Notes: Your GearScore and item level, and other players' when you point at them. Nothing else.
+## Notes-esES: Tu GearScore y nivel de objeto, y los de otros jugadores al pasar el ratón. Nada más.
+## Notes-esMX: Tu GearScore y nivel de objeto, y los de otros jugadores al pasar el ratón. Nada más.
+## Notes-ptBR: Seu GearScore e nível de item, e os de outros jogadores ao passar o mouse. Nada mais.
+## Author: GG Forge
+## Version: 0.1.0
+## IconTexture: Interface\AddOns\SimpleGearScore\Media\Icon
+## X-Website: https://gg-forge.com
+## X-License: MIT
+## SavedVariables: SimpleGearScoreDB
+## AllowLoadGameType: camelot
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+
+Locales.lua
+Brand.lua
+Base.lua
+Score.lua
+Core.lua
